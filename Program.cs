@@ -1,3 +1,5 @@
+﻿using NSwag.AspNetCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -12,6 +14,10 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+
+    var settings = new SwaggerUiOwinSettings();
+    
+    app.UseSwaggerUi(settings);
 }
 
 app.UseHttpsRedirection();
