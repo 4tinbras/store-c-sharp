@@ -10,7 +10,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace store_c_sharp.Migrations
 {
     [DbContext(typeof(ShoppingContext))]
-    [Migration("20261203175900_InitialCreate")]
+    [Migration("20261203213918_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
