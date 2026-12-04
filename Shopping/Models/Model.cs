@@ -2,6 +2,8 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 
+namespace Shopping;
+
 public class ShoppingContext : DbContext
 {
     public DbSet<PurchaseOrder> PurchaseOrders { get; set; }
