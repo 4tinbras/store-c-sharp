@@ -15,7 +15,7 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 
-    var settings = new SwaggerUiOwinSettings();
+    var settings = new SwaggerUiSettings();
     
     app.UseSwaggerUi(settings);
 }
