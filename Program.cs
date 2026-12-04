@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using NSwag.AspNetCore;
-using Shopping;
+using Shopping.Model;
+using Shopping.Context;
 
 var builder = WebApplication.CreateBuilder(args);
 
