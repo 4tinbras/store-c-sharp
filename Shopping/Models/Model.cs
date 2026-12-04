@@ -18,6 +18,11 @@ public class ShoppingContext : DbContext
         DbPath = System.IO.Path.Join(path, "shopping.db");
     }
 
+    public ShoppingContext(DbContextOptions<ShoppingContext> options)
+        : base(options)
+    {
+    }
+
     // The following configures EF to create a Sqlite database file in the
     // special "local" folder for your platform.
     protected override void OnConfiguring(DbContextOptionsBuilder options)
